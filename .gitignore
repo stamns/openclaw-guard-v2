@@ -1,0 +1,7 @@
+# gitignore for openclaw-guard-v2
+*.log
+*.tmp
+data/
+backups/
+.DS_Store
+Thumbs.db
